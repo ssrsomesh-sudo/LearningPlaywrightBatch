@@ -1,17 +1,33 @@
 # Learning Playwright Batch
 
-This repository contains the `testing_academy_class_2026` project with the Playwright learning examples.
+This repository contains the `testing_academy_class_2026` Playwright learning examples used in the course.
 
-Contents:
-- `chapter_01_basics/` — example files for getting started.
+Contents
+- `chapter_01_basics/` — simple JS examples and Playwright checks for getting started.
 
-To push changes to your GitHub repo (you may be prompted for credentials):
+Quick start
+1. Install dependencies (Node.js >= 16 recommended):
 
 ```powershell
-git init
-git add .
-git commit -m "Initial commit: add project files"
-git branch -M main
-git remote add origin https://github.com/ssrsomesh-sudo/LearningPlaywrightBatch.git
-git push -u origin main
+npm install
+npx playwright install
 ```
+
+2. Run tests (if Playwright tests are added):
+
+```powershell
+npx playwright test
+```
+
+Repository
+- Remote: https://github.com/ssrsomesh-sudo/LearningPlaywrightBatch
+
+Contributing
+- Open an issue or create a PR with any improvements or sample tests.
+
+License
+- Add a LICENSE file if you wish to make this project public under a specific license.
+
+Notes
+- This README is intentionally minimal. I can add a `package.json`, sample Playwright test, and CI workflow if you want — tell me which you'd prefer and I'll add them.
+
